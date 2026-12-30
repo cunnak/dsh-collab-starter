@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dsh-desktop": {
+      "command": "node",
+      "args": [
+        "<替换为你的用户目录>/.dsh/profiles/desktop/node_modules/dsh-mcp-bridge-server/bin/dsh-mcp-stdio.mjs"
+      ]
+    }
+  }
+}

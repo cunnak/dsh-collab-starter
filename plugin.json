@@ -1,0 +1,20 @@
+{
+  "name": "dsh-collab-starter",
+  "displayName": "AGY → DSH 协作施工包",
+  "version": "1.0.0",
+  "description": "用 Antigravity 作为主控规划与独立审查方、通过 MCP dsh-desktop 调度 DeepSeek Harness（DSH）桌面端施工的可复用协作套件，含 dsh-collab、team、setup-team 三个技能、dsh-watcher 轻量看门子代理与常驻审查闸门。",
+  "author": {
+    "name": "cunnak",
+    "url": "https://github.com/cunnak"
+  },
+  "homepage": "https://github.com/cunnak/dsh-collab-starter",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cunnak/dsh-collab-starter"
+  },
+  "suggestedPrompts": [
+    "运行 setup-team，探测我的 DSH 可用模型并生成 ~/.agents/team.md",
+    "先检查当前仓库 git status，再按 dsh-collab 协议派一个只读任务给 DSH",
+    "按 dsh-collab 协议拆分任务派给 DSH 施工，结束后由主控独立审查与实测"
+  ]
+}
